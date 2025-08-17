@@ -1,0 +1,15 @@
+2025-07-08 12:31:50,242 - INFO - Ingesting begin_inventory.csv in db
+2025-07-08 12:31:51,595 - INFO - Ingesting end_inventory.csv in db
+2025-07-08 12:31:55,973 - INFO - Ingesting purchases.csv in db
+2025-07-08 12:32:14,937 - INFO - Ingesting purchase_prices.csv in db
+2025-07-08 12:32:26,928 - INFO - Ingesting sales.csv in db
+2025-07-08 12:35:02,522 - INFO - Ingesting vendor_invoice.csv in db
+2025-07-08 12:35:02,605 - INFO - -------------Ingestion Complete-------------
+2025-07-08 12:35:02,606 - INFO - 
+Total Time Taken: 3.2092392961184184 minutes
+2025-07-14 11:34:12,357 - INFO - Ingesting begin_inventory.csv in db
+2025-07-14 11:34:14,496 - INFO - Ingesting end_inventory.csv in db
+2025-07-14 11:34:19,519 - INFO - Ingesting purchases.csv in db
+2025-07-14 11:34:43,556 - INFO - Ingesting purchase_prices.csv in db
+2025-07-14 11:34:57,456 - INFO - Ingesting sales.csv in db
+2025-07-14 11:37:10,669 - DEBUG - locator: <matplotlib.ticker.AutoLocator object at 0x000001EAEB4E8B90>
